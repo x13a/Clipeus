@@ -1,20 +1,17 @@
-import org.jetbrains.kotlin.gradle.dsl.JvmTarget
-
 plugins {
     alias(libs.plugins.android.application)
-    alias(libs.plugins.kotlin.android)
 }
 
 android {
     namespace = "me.lucky.clipeus"
     compileSdk {
-        version = release(36)
+        version = release(37)
     }
 
     defaultConfig {
         applicationId = "me.lucky.clipeus"
         minSdk = 23
-        targetSdk = 36
+        targetSdk = 37
         versionCode = 8
         versionName = "1.1.1"
 
@@ -36,12 +33,6 @@ android {
     }
     lint {
         disable.add("MissingTranslation")
-    }
-}
-
-kotlin {
-    compilerOptions {
-        jvmTarget.set(JvmTarget.JVM_17)
     }
 }
 
